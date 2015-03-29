@@ -4,7 +4,7 @@ Tags: TLCL
 Category: Reading
 
 ###### 声明：
->这不是shell入门文章，  
+这不是shell入门文章，  
 这不是TLCL(The Linux Command Line)评语，  
 这甚至不是逻辑清晰的文章，  
 是的，本文逻辑会很混乱，  
